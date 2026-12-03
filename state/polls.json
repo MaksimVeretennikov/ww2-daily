@@ -4268,6 +4268,20 @@
       ],
       "correct_index": 1,
       "explanation": "Посадочной палубы не было. Если суша недостижима, лётчик приводнялся или прыгал с парашютом у конвоя; его должны были подобрать корабли."
+    },
+    {
+      "date": "2026-12-03",
+      "ww2_date": "1941-12-03",
+      "theme": "Moscow November1941 State Public Historical Library underground branch at Kurskaya metro station: opened evening28November, documented in Moskovsky Bolshevik29November, reading room for nightly shelter users",
+      "question": "На какой станции московского метро к концу ноября 1941 года работал филиал Государственной публичной исторической библиотеки?",
+      "options": [
+        "«Курская»",
+        "«Маяковская»",
+        "«Сокольники»",
+        "«Кировская»"
+      ],
+      "correct_index": 0,
+      "explanation": "Филиал открылся на «Курской» вечером 28 ноября 1941 года. После остановки поездов на платформе оборудовали читальный зал и выдавали книги москвичам, пришедшим на ночь в метро."
     }
   ]
 }
