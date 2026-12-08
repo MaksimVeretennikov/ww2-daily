@@ -4324,6 +4324,20 @@
       ],
       "correct_index": 2,
       "explanation": "Свободно стоящий «ёж» при наезде мог перекатиться под днище и приподнять танк, лишая гусеницы сцепления с землёй. Для этого его не закрепляли и не вкапывали."
+    },
+    {
+      "date": "2026-12-08",
+      "ww2_date": "1941-12-08",
+      "theme": "Soviet FOG-1 flamethrower introduced1941: powder-charge gases expel fuel from reservoir, rather than compressed-air/nitrogen cylinders or manual pump; July12GKO115ss production directive confirms pre-target existence",
+      "question": "Чем вытеснялась огнесмесь из резервуара советского огнемёта ФОГ-1, появившегося в 1941 году?",
+      "options": [
+        "Сжатым азотом из баллона",
+        "Газами порохового заряда",
+        "Ручным поршневым насосом",
+        "Сжатым воздухом из баллона"
+      ],
+      "correct_index": 1,
+      "explanation": "В ФОГ-1 огнесмесь выбрасывалась давлением газов порохового заряда. Это был однозарядный огнемёт: одной заправки хватало на один выстрел."
     }
   ]
 }
