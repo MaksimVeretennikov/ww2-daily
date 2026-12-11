@@ -4359,15 +4359,15 @@
       "theme": "MG34 infantry machinegun in1941: double-crescent trigger selects semi-automatic or fullyautomatic fire, upper segment single shots and lower continuous fire; distinct from feed-direction selection, cyclic-rate adjustment and separate safety",
       "question": "В 1941 году на немецком пехотном пулемёте MG 34 применялся спусковой крючок с двумя выемками для пальца. Для чего они служили?",
       "options": [
-        "Выбор одиночного или автоматического огня",
-        "Выбор низкого или высокого темпа стрельбы",
         "Выбор левой или правой стороны подачи ленты",
-        "Включение и выключение предохранителя"
+        "Включение и выключение предохранителя",
+        "Выбор одиночного или автоматического огня",
+        "Выбор низкого или высокого темпа стрельбы"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Верхняя часть спускового крючка MG 34 давала одиночные выстрелы, нижняя — автоматический огонь. Отдельный переводчик режимов для этого не требовался.",
       "telegram_message_id": 866,
-      "recovery_note": "Telegram accepted quiz866 and its shuffled answer mapping was verified on 2026-12-11 before the cloud environment disconnected during git save. Memory recovered through GitHub; options here are in original draft order, and correct_index refers to that stored order."
+      "recovery_note": "Telegram accepted quiz866 on 2026-12-11. Memory was recovered through GitHub after cloud disconnection; actual shuffled option order subsequently restored from the retained Telegram receipt."
     }
   ]
 }
