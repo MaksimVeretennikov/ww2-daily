@@ -1,1 +1,1 @@
-{"time": "2026-12-11T12:02:22.057998+00:00", "slot": "quiz", "stage": "publish", "event": "started"}
+{"time": "2026-12-11T12:02:24.862056+00:00", "slot": "quiz", "stage": "publish", "event": "delivery_checked", "result": "not_present", "latest_channel_message": 865, "checked_next_message": 866, "action": "single_retry_without_force"}
