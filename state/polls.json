@@ -4368,6 +4368,20 @@
       "explanation": "Верхняя часть спускового крючка MG 34 давала одиночные выстрелы, нижняя — автоматический огонь. Отдельный переводчик режимов для этого не требовался.",
       "telegram_message_id": 866,
       "recovery_note": "Telegram accepted quiz866 on 2026-12-11. Memory was recovered through GitHub after cloud disconnection; actual shuffled option order subsequently restored from the retained Telegram receipt."
+    },
+    {
+      "date": "2026-12-12",
+      "ww2_date": "1941-12-12",
+      "theme": "Canadian C Force arrives in Hong Kong in November 1941",
+      "question": "В ноябре 1941 года из Канады в Азию прибыли два батальона — «Виннипегские гренадеры» и «Королевские стрелки Канады». Гарнизон какого города они усилили?",
+      "options": [
+        "Сингапура",
+        "Гонконга",
+        "Коломбо",
+        "Рангуна"
+      ],
+      "correct_index": 1,
+      "explanation": "16 ноября канадцы высадились в Гонконге. Вместе со штабом бригады они составляли отряд «С» численностью 1975 человек. Уже 8 декабря по местному времени начались бои за колонию."
     }
   ]
 }
