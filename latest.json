@@ -1,1 +1,1 @@
-{"time": "2026-12-13T06:12:11.586285+00:00", "slot": "morning", "stage": "memory", "event": "started"}
+{"time": "2026-12-13T06:12:15.333452+00:00", "slot": "morning", "stage": "memory", "event": "pre_send_checked", "run_id": "morning-2026-12-13-060433", "moscow_date": "2026-12-13", "latest_channel_message": "ww2_dnevnik/870", "result": "absent_no_prior_send_no_concurrent_process"}
