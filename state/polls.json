@@ -4382,6 +4382,20 @@
       ],
       "correct_index": 1,
       "explanation": "16 ноября канадцы высадились в Гонконге. Вместе со штабом бригады они составляли отряд «С» численностью 1975 человек. Уже 8 декабря по местному времени начались бои за колонию."
+    },
+    {
+      "date": "2026-12-13",
+      "ww2_date": "1941-12-13",
+      "theme": "British Airgraph postal system introduced1941: letters photographed onto microfilm for long-distance transport, then printed on photographicpaper at destination; distinct from airmailing photocopies, punchedtelegraph tape or typed paper copies; not laterUSVmail",
+      "question": "В британской почтовой системе Airgraph, начавшей работу в 1941 году, что перевозили самолётом вместо оригиналов писем?",
+      "options": [
+        "Тонкую бумагу с машинописными копиями писем",
+        "Фотобумагу с уменьшенными снимками писем",
+        "Перфоленту с закодированными текстами писем",
+        "Микрофильм с уменьшенными снимками писем"
+      ],
+      "correct_index": 3,
+      "explanation": "Письма снимали на микрофильм. В пункте назначения кадры печатали на фотобумаге и доставляли адресатам. Так уменьшали вес и объём авиапочты."
     }
   ]
 }
