@@ -1,1 +1,1 @@
-{"time": "2026-12-13T12:03:06.482089+00:00", "slot": "quiz", "stage": "memory", "event": "started"}
+{"time": "2026-12-13T12:03:10.721479+00:00", "slot": "quiz", "stage": "memory", "event": "pre_send_checked", "run_id": "quiz-2026-12-13-primary", "moscow_date": "2026-12-13", "latest_channel_message": "ww2_dnevnik/871", "result": "quiz_absent_no_prior_send_no_concurrent_process"}
