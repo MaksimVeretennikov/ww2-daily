@@ -1,1 +1,1 @@
-{"time": "2026-12-14T17:05:00.514019+00:00", "slot": "evening", "stage": "memory", "event": "pre_send_checked", "run_id": "evening-2026-12-14-document", "moscow_date": "2026-12-14", "kind": "document", "latest_channel_message": "ww2_dnevnik/875", "result": "evening_absent_no_prior_send_no_concurrent_process"}
+{"time": "2026-12-14T17:05:02.280585+00:00", "slot": "evening", "stage": "memory", "event": "completed", "exit_code": 0}
