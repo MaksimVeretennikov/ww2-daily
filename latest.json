@@ -1,1 +1,1 @@
-{"time": "2026-12-14T12:07:19.740833+00:00", "slot": "quiz", "stage": "save", "event": "started"}
+{"time": "2026-12-14T12:07:21.462003+00:00", "slot": "quiz", "stage": "save", "event": "run_finished", "run_id": "quiz-2026-12-14-primary", "moscow_date": "2026-12-14", "result": "published_saved_pushed", "message_id": 875, "main_commit": "4ec55d0d4a74a13e396b83d2926d62cc206c1fc2"}
