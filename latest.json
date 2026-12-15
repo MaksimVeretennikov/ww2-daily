@@ -1,1 +1,1 @@
-{"time": "2026-12-15T17:09:17.082850+00:00", "slot": "evening", "stage": "save", "event": "run_finished", "run_id": "evening-2026-12-15-weapon", "moscow_date": "2026-12-15", "result": "published_saved_pushed", "kind": "weapon", "message_id": 879, "main_commit": "34abfce8038f9469768019944d6f2f8c1c781dd1"}
+{"time": "2026-12-15T17:09:18.680870+00:00", "slot": "evening", "stage": "save", "event": "completed", "exit_code": 0}
