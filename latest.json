@@ -1,1 +1,1 @@
-{"time": "2026-12-17T17:02:51.634159+00:00", "slot": "evening", "stage": "memory", "event": "run_claimed", "run_id": "evening-2026-12-17-primary", "moscow_date": "2026-12-17", "kind": "photo", "latest_channel_message": 884}
+{"time": "2026-12-17T17:02:53.708066+00:00", "slot": "evening", "stage": "memory", "event": "completed", "exit_code": 0}
