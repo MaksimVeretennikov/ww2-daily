@@ -4438,6 +4438,20 @@
       ],
       "correct_index": 3,
       "explanation": "Пловцы доставляли заряд к цели, отсоединяли головную часть SLC и закрепляли её под днищем. Аппарат служил средством доставки, а не торпедой для удара в борт."
+    },
+    {
+      "date": "2026-12-17",
+      "ww2_date": "1941-12-17",
+      "theme": "US SCR-536/BC-611 handheld radio massproducedfromJuly1941: extending telescopic aerial operates internal power switch, collapsing it switches off; distinctfromsidePTT,batterycover,antennaprotectivecap; no later variants or campaigns",
+      "question": "Какая деталь американской ручной радиостанции SCR-536, выпускавшейся в 1941 году, заодно управляла выключателем питания?",
+      "options": [
+        "Боковая клавиша приёма-передачи",
+        "Нижняя крышка батарейного отсека",
+        "Телескопическая штыревая антенна",
+        "Верхний защитный колпачок антенны"
+      ],
+      "correct_index": 2,
+      "explanation": "При выдвижении антенны замыкался внутренний выключатель, при складывании питание отключалось. Боковая клавиша переключала приём и передачу."
     }
   ]
 }
