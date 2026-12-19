@@ -1,1 +1,1 @@
-{"time": "2026-12-19T12:56:45.421130+00:00", "slot": "quiz", "stage": "memory", "event": "run_finished", "moscow_date": "2026-12-19", "result": "skipped_already_published", "message_id": 890}
+{"time": "2026-12-19T12:56:46.929541+00:00", "slot": "quiz", "stage": "memory", "event": "completed", "exit_code": 0}
