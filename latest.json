@@ -1,1 +1,1 @@
-{"time": "2026-12-19T17:11:21.570367+00:00", "slot": "evening", "stage": "save", "event": "started"}
+{"time": "2026-12-19T17:11:23.462736+00:00", "slot": "evening", "stage": "save", "event": "run_finished", "run_id": "person-2026-12-19-primary", "moscow_date": "2026-12-19", "kind": "person", "result": "published_saved_pushed", "message_id": 891, "photo_sent": false, "commit": "ae56207b51721e05f0d12d651fde01e8b7e39c0a"}
