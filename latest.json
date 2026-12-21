@@ -1,1 +1,1 @@
-{"time": "2026-12-21T12:04:30.507489+00:00", "slot": "quiz", "stage": "save", "event": "run_finished", "run_id": "quiz-2026-12-21-primary", "moscow_date": "2026-12-21", "result": "published_saved_pushed", "message_id": 896, "commit": "42d9baebc58fd1641deb011a94a29a72fc6a71fa"}
+{"time": "2026-12-21T12:04:32.476058+00:00", "slot": "quiz", "stage": "save", "event": "completed", "exit_code": 0}
