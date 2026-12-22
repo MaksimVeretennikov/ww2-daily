@@ -1,1 +1,1 @@
-{"time": "2026-12-22T12:04:40.619516+00:00", "slot": "quiz", "stage": "memory", "event": "run_claimed", "run_id": "quiz-2026-12-22-primary", "moscow_date": "2026-12-22", "result": "claim_recovered_after_journal_write_failure_no_send"}
+{"time": "2026-12-22T12:04:42.667433+00:00", "slot": "quiz", "stage": "memory", "event": "completed", "exit_code": 0}
