@@ -1,1 +1,1 @@
-{"time": "2026-12-22T12:09:49.721350+00:00", "slot": "quiz", "stage": "memory", "event": "started"}
+{"time": "2026-12-22T12:09:53.658321+00:00", "slot": "quiz", "stage": "memory", "event": "pre_send_checked", "run_id": "quiz-2026-12-22-primary", "moscow_date": "2026-12-22", "latest_channel_message": 898, "result": "absent_no_prior_send_no_concurrent_process"}
