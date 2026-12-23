@@ -1,1 +1,1 @@
-{"time": "2026-12-23T17:08:00.481628+00:00", "slot": "evening", "stage": "memory", "event": "pre_send_checked", "run_id": "perspectives-2026-12-23-primary", "moscow_date": "2026-12-23", "latest_channel_message": 902, "result": "absent_no_prior_send_no_concurrent_process"}
+{"time": "2026-12-23T17:08:02.568671+00:00", "slot": "evening", "stage": "memory", "event": "completed", "exit_code": 0}
