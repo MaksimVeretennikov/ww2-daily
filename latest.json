@@ -1,1 +1,1 @@
-{"time": "2026-12-25T17:06:18.387344+00:00", "slot": "evening", "stage": "memory", "event": "started"}
+{"time": "2026-12-25T17:06:24.150006+00:00", "slot": "evening", "stage": "memory", "event": "run_claimed", "run_id": "numbers-2026-12-25-primary", "moscow_date": "2026-12-25", "result": "absent_no_prior_send_channel908"}
