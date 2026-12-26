@@ -1,1 +1,1 @@
-{"time": "2026-12-26T06:10:51.506450+00:00", "slot": "morning", "stage": "save", "event": "completed", "exit_code": 0}
+{"time": "2026-12-26T06:11:09.489627+00:00", "slot": "morning", "stage": "save", "event": "run_finished", "run_id": "daily-2026-12-26-primary", "moscow_date": "2026-12-26", "result": "published_saved_pushed", "message_id": 910, "commit": "f311e752d02d409faed27a307384acb422e0a672"}
