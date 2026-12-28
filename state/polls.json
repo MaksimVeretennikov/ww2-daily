@@ -4592,6 +4592,20 @@
       ],
       "correct_index": 2,
       "explanation": "Дульце гильзы входило в казённую часть ствола и при выстреле расширялось, уплотняя стык. Это уменьшало утечку пороховых газов между барабаном и стволом."
+    },
+    {
+      "date": "2026-12-28",
+      "ww2_date": "1941-12-28",
+      "theme": "Britain autumn1941 CC41 compulsory marking for Utility textiles and garments: compliance with government quality standards, not civil-defence allocation, American-only materials or exemption from clothing coupons; no later retail rollout or furniture scheme.",
+      "question": "В Британии осенью 1941 года ввели обязательную маркировку CC41 для тканей и одежды. Что она обозначала?",
+      "options": [
+        "Предназначение для гражданской обороны",
+        "Продажу без предъявления вещевых купонов",
+        "Соответствие стандартам программы Utility",
+        "Пошив исключительно из американского сырья"
+      ],
+      "correct_index": 2,
+      "explanation": "CC41 отмечал соответствие государственным стандартам Utility. Знак помогал узнавать изделия контролируемого качества. Требование вещевых купонов при покупке сохранялось."
     }
   ]
 }
