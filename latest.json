@@ -1,1 +1,1 @@
-{"time": "2026-12-30T16:58:15.972134+00:00", "slot": "evening", "stage": "sources", "event": "started"}
+{"time": "2026-12-30T16:58:23.983101+00:00", "slot": "evening", "stage": "sources", "event": "run_claimed", "run_id": "evening-2026-12-30-primary", "moscow_date": "2026-12-30", "result": "absent_no_prior_send_channel923"}
