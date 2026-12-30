@@ -1,1 +1,1 @@
-{"time": "2026-12-30T12:59:28.756442+00:00", "slot": "quiz", "stage": "memory", "event": "run_finished", "run_id": "quiz-2026-12-30-reserve16", "moscow_date": "2026-12-30", "result": "skipped_already_published", "message_ids": [923]}
+{"time": "2026-12-30T13:56:04.956723+00:00", "slot": "quiz", "stage": "memory", "event": "started"}
