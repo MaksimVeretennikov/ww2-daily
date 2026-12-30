@@ -1,1 +1,1 @@
-{"time": "2026-12-30T12:02:49.674524+00:00", "slot": "quiz", "stage": "sources", "event": "pre_send_checked", "run_id": "quiz-2026-12-30-primary", "moscow_date": "2026-12-30", "latest_channel_message": 922, "result": "absent_no_prior_send_no_concurrent_process"}
+{"time": "2026-12-30T12:02:53.175154+00:00", "slot": "quiz", "stage": "sources", "event": "completed", "exit_code": 0}
