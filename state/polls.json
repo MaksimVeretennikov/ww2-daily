@@ -4620,6 +4620,20 @@
       ],
       "correct_index": 2,
       "explanation": "Надутый жилет напоминал пышную фигуру Мэй Уэст. Это прозвище лётчиков засвидетельствовано уже в 1940 году."
+    },
+    {
+      "date": "2026-12-30",
+      "ww2_date": "1941-12-30",
+      "theme": "Soviet passenger steam locomotive Su in1941: letterS inheritedfromSormovo predecessor, meansSormovskyUsilenny, despiteSu designbeingKolomna; distinctfromKalugaliberation morning",
+      "question": "В 1941 году в СССР работают пассажирские паровозы Су. Буква «С» в их серии унаследована от предшественника. Какой завод она обозначает?",
+      "options": [
+        "Харьковский завод",
+        "Коломенский завод",
+        "Брянский завод",
+        "Сормовский завод"
+      ],
+      "correct_index": 3,
+      "explanation": "Су — «Сормовский усиленный». Название унаследовано от серии С, созданной на Сормовском заводе. Сам проект Су разработали в Коломне."
     }
   ]
 }
