@@ -1,1 +1,1 @@
-{"time": "2026-12-30T06:57:03.488203+00:00", "slot": "morning", "stage": "memory", "event": "run_finished", "run_id": "daily-2026-12-30-reserve10", "moscow_date": "2026-12-30", "result": "skipped_already_published", "message_ids": [922]}
+{"time": "2026-12-30T08:00:31.239761+00:00", "slot": "morning", "stage": "memory", "event": "started"}
