@@ -1,1 +1,1 @@
-{"time": "2026-12-31T12:04:37.946034+00:00", "slot": "quiz", "stage": "sources", "event": "run_claimed", "run_id": "quiz-2026-12-31-primary", "moscow_date": "2026-12-31", "result": "absent_no_prior_send_channel925"}
+{"time": "2026-12-31T12:04:41.952104+00:00", "slot": "quiz", "stage": "sources", "event": "completed", "exit_code": 0}
