@@ -1,1 +1,1 @@
-{"time": "2027-01-01T17:16:17.590261+00:00", "slot": "evening", "stage": "sources", "event": "started"}
+{"time": "2027-01-01T17:16:26.782761+00:00", "slot": "evening", "stage": "sources", "event": "pre_send_checked", "run_id": "evening-2027-01-01-primary", "moscow_date": "2027-01-01", "latest_channel_message": 929, "result": "absent_no_prior_send_no_concurrent_process"}
